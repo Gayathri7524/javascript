@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const books=[
+            {title:'book a',author:'author 1',price:200},
+            {title:'book b',author:'author 2',price:300},
+            {title:'book c',author:'author 3',price:400}
+        ];
+       var bookName=prompt("enter a book title");
+       var reqBook=books.find(b=>b.title==bookName);
+       //var reqBook=books.forEach(b=>b.price=parseInt(b.price*0.1));
+       // console.log(books) 
+       document.write(reqBook.title+" "+"-"+" "+ reqBook.author)
+        //document.write(bookName)
+    </script>
+</body>
+</html>
